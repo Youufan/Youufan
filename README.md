@@ -1,3 +1,1 @@
-Hi I'm Yufan
-Year 1 @ NTU MSE
-Interests: Soft robotics x ML 
+Hi I'm Yufan, current Y1 student @ NTU MSE. Interests: Soft robotics x ML 
